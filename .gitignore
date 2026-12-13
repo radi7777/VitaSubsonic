@@ -1,0 +1,11 @@
+build/
+host/out/
+.DS_Store
+.vscode/
+# nur lokal: Notizen und Werkzeuge mit Adressen aus dem Heimnetz, alter Versuch, Entwurfsbilder
+CLAUDE.md
+tools/
+tontest/
+docs/albums.png
+docs/tracks.png
+docs/vergleich.png
